@@ -34,9 +34,6 @@ jobs:
       # ============= InvisiRisk Setup =============
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
-        with:
-          api_url: "https://app.invisirisk.com"
-          app_token: ${{ secrets.IR_API }}
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: npm install --no-audit --no-fund
@@ -52,9 +49,6 @@ jobs:
       # ============= InvisiRisk Setup =============
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
-        with:
-          api_url: "https://app.invisirisk.com"
-          app_token: ${{ secrets.IR_API }}
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: go mod download -x
@@ -70,9 +64,6 @@ jobs:
       # ============= InvisiRisk Setup =============
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
-        with:
-          api_url: "https://app.invisirisk.com"
-          app_token: ${{ secrets.IR_API }}
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: bundle install
